@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4eee5"><meta name="description" content="A little world, made just for Binaa.">
+  <title>The Little Things — for Binaa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="music-dock" id="music-dock" aria-label="Music collection"><span class="equalizer">♫</span><span class="dock-label">A little soundtrack</span><button id="music-toggle" aria-label="Show music collection">＋</button></div>
+  <aside class="music-panel" id="music-panel" aria-hidden="true">
+    <div class="panel-head"><div><span class="eyebrow">THE LITTLE RECORD COLLECTION</span><h3>For the soundtrack.</h3></div><button class="icon-button" id="music-close" aria-label="Close">×</button></div>
+    <p class="muted small">No autoplay. Pick a song and open it in Spotify.</p>
+    <a class="track" target="_blank" rel="noopener" href="https://open.spotify.com/search/Anything%20You%20Want%20Reality%20Club"><span>01</span><b>Anything You Want</b><small>Reality Club ↗</small></a>
+    <a class="track" target="_blank" rel="noopener" href="https://open.spotify.com/search/Pilihanku%20MALIQ%20and%20D%20Essentials"><span>02</span><b>Pilihanku</b><small>MALIQ &amp; D'Essentials ↗</small></a>
+    <a class="track" target="_blank" rel="noopener" href="https://open.spotify.com/search/Thank%20You%20for%20Hijacking%20My%20Existential%20Crisis%20Reality%20Club"><span>03</span><b>Thank You for Hijacking My Existential Crisis</b><small>Reality Club ↗</small></a>
+    <a class="track" target="_blank" rel="noopener" href="https://open.spotify.com/search/Serta%20Mulia%20Sal%20Priadi"><span>04</span><b>Serta Mulia</b><small>Sal Priadi ↗</small></a>
+    <p class="tiny muted">A tiny collection of songs that belong in this little book.</p>
+  </aside>
+
+  <main>
+    <section class="gate screen active" id="welcome">
+      <div class="ambient a1"></div><div class="ambient a2"></div>
+      <div class="gate-card">
+        <p class="eyebrow">A LITTLE SOMETHING · JUST FOR YOU</p>
+        <div class="envelope" aria-hidden="true"><div class="env-back"></div><div class="letter-peek">for Binaa <span>♡</span></div><div class="env-front"></div><div class="env-flap"></div><div class="seal">♡</div></div>
+        <p class="script">A note has found its way to you</p>
+        <h1>You've got<br><em>something.</em></h1>
+        <p class="intro-copy">I made a little corner of the internet, just for one person. Come take a look?</p>
+        <button class="primary" id="begin">Open the envelope <span>↗</span></button>
+        <p class="tiny muted">Best opened slowly, with a little time to spare.</p>
+      </div>
+      <span class="corner-note">DECEMBER 17 · A SPECIAL EDITION</span>
+    </section>
+
+    <section class="gate screen" id="quiz">
+      <div class="quiz-wrap"><div class="topline"><span class="monogram">TLT ♡</span><span class="eyebrow">BEFORE YOU COME IN</span></div>
+        <div class="progress"><span id="progress-fill"></span></div><div class="progress-label" id="progress-label">A LITTLE QUESTION · 01 / 03</div>
+        <article class="question-card"><span class="tape"></span><span class="q-number" id="q-number">01</span><p class="eyebrow">LET'S SEE IF IT'S REALLY YOU</p><h2 id="question">Eh, biasanya orang-orang manggil kamu apa, sih?</h2>
+          <form id="answer-form"><input id="answer" autocomplete="off" placeholder="Jawab di sini..." required><p id="feedback" class="feedback" aria-live="polite"></p><button class="primary" id="answer-submit">Ini jawabanku <span>↗</span></button></form>
+        </article><p class="tiny muted center">Santai aja, nggak ada yang buru-buru.</p>
+      </div>
+    </section>
+
+    <section class="gate screen" id="unlocked"><div class="unlock-card"><div class="flower">✿</div><p class="eyebrow">THAT'S YOU, ISN'T IT?</p><h1>I knew it<br><em>was you.</em></h1><p>Semua yang ada di dalam sini dikumpulkan sambil mengingat kamu.</p><button class="primary" id="enter">Come on in, Binaa <span>♡</span></button></div></section>
+
+    <div id="book" class="hidden">
+      <header class="site-nav"><a href="#top" class="wordmark">THE LITTLE THINGS <i>♡</i></a><span class="nav-caption">a scrapbook for Binaa</span><a href="#letter" class="nav-link">A letter for you ↓</a></header>
+      <section class="hero" id="top">
+        <div class="hero-sticker sticker-one">✳</div><div class="hero-sticker sticker-two">✿</div>
+        <div class="hero-inner"><p class="eyebrow">A COLLECTION OF LITTLE THINGS · 2026</p><h1>The Little<br><em>Things</em></h1><p class="hero-sub">A little world, made just for you.</p>
+          <figure class="hero-photo polaroid"><img src="assets/photos/memories-02.webp" alt="A photo memory together"><figcaption>somewhere in my camera roll ♡</figcaption></figure>
+          <p class="dedication">made with a little thought<br>and a lot of heart — for Binaa</p>
+          <a class="scroll-cue" href="#chapters">TAKE A LITTLE LOOK <span>↓</span></a>
+        </div>
+      </section>
+
+      <section class="chapter-index section-wrap" id="chapters"><div class="section-heading"><p class="eyebrow">A FEW PAGES FOR YOU</p><h2>Inside this<br><em>little book.</em></h2><p class="muted">No particular order. Just things I wanted you to keep.</p></div>
+        <div class="index-grid">
+          <a href="#about" class="index-card blush"><span>01 / THE PERSON</span><b>A little about you</b><small>The little things that make you, you. ↗</small></a>
+          <a href="#memories" class="index-card sage"><span>02 / THE MOMENTS</span><b>Little memories</b><small>Some moments worth keeping. ↗</small></a>
+          <a href="#existential" class="index-card lilac"><span>03 / THE SOUNDTRACK</span><b>Thank You for Hijacking My Existential Crisis</b><small>A little chapter for a familiar song. ↗</small></a>
+          <a href="#reminders" class="index-card butter"><span>04 / THE LITTLE NOTES</span><b>Just a few reminders</b><small>For whenever you need them. ↗</small></a>
+          <a href="#letter" class="index-card paper"><span>05 / THE LETTER</span><b>A letter for you</b><small>Some birthday wishes. ↗</small></a>
+        </div>
+      </section>
+
+      <section class="about section-wrap" id="about"><div class="section-heading"><p class="eyebrow">CHAPTER 01 · THE PERSON</p><h2>A little<br><em>about you.</em></h2><p class="muted">Some things I hope you never forget about yourself.</p></div>
+        <div class="about-layout"><figure class="polaroid tilt-left"><img src="assets/photos/binaa-02.webp" alt="Binaa smiling"><figcaption>that's our Bina ♡</figcaption></figure><div class="about-copy"><p class="script">A few things that are so you...</p><div class="quality-note"><span>01</span><p>Your cheerful energy. Somehow, you make an ordinary moment feel a little more fun.</p></div><div class="quality-note"><span>02</span><p>The way you put things into words. Sometimes random, sometimes funny, but somehow comforting.</p></div><div class="quality-note"><span>03</span><p>Your kindness. You share happiness without making a big deal out of it.</p></div><p class="hand-note">please don't ever underestimate these little things. ♡</p></div></div>
+      </section>
+
+      <section class="memories section-wrap" id="memories"><div class="section-heading"><p class="eyebrow">CHAPTER 02 · THE MOMENTS</p><h2>Little<br><em>memories.</em></h2><p class="muted">A few moments that deserve a place in here.</p></div>
+        <div class="memory-story"><div><span class="date-tag">HOW IT STARTED</span><h3>Same campus, same major.</h3><p>Dari satu jurusan yang sama, sampai akhirnya ada cerita-cerita kecil yang jadi kenangan.</p></div><figure class="polaroid"><img src="assets/photos/memories-01.webp" alt="A photo together"><figcaption>one for the scrapbook</figcaption></figure></div>
+        <div class="pvj-story"><figure class="polaroid tilt-left"><img src="assets/photos/pvj-03.webp" alt="Photobooth memories at PVJ"><figcaption>PVJ · the photobooth day</figcaption></figure><div><span class="date-tag">THE PVJ DAY</span><h3>That day at PVJ.</h3><p>First time ketemu lagi, makan sushi, terus photobooth. Sesederhana itu, tapi jadi salah satu momen yang layak disimpan.</p></div></div>
+        <div class="gallery-head"><p class="eyebrow">A FEW MORE LITTLE MOMENTS</p><span class="muted tiny">tap a photo to take a closer look</span></div>
+        <div class="photo-grid" id="photo-grid">
+          <button class="photo-tile tall" data-full="assets/photos/binaa-01.webp"><img src="assets/photos/binaa-01.webp" alt="Binaa portrait"><span>Binaa, being Binaa</span></button>
+          <button class="photo-tile" data-full="assets/photos/memories-04.webp"><img src="assets/photos/memories-04.webp" alt="A close-up memory"><span>a little memory</span></button>
+          <button class="photo-tile" data-full="assets/photos/pvj-05.webp"><img src="assets/photos/pvj-05.webp" alt="Food from the PVJ day"><span>something yummy</span></button>
+          <button class="photo-tile wide" data-full="assets/photos/random-01.webp"><img src="assets/photos/random-01.webp" alt="A little everyday moment"><span>the little things</span></button>
+          <button class="photo-tile" data-full="assets/photos/memories-03.webp"><img src="assets/photos/memories-03.webp" alt="A shared photo"><span>us, somewhere</span></button>
+          <button class="photo-tile tall" data-full="assets/photos/binaa-03.webp"><img src="assets/photos/binaa-03.webp" alt="Binaa enjoying a drink"><span>little snapshots</span></button>
+          <button class="photo-tile" data-full="assets/photos/pvj-02.webp"><img src="assets/photos/pvj-02.webp" alt="Browsing together"><span>just looking around</span></button>
+          <button class="photo-tile" data-full="assets/photos/random-03.webp"><img src="assets/photos/random-03.webp" alt="A meal"><span>good food, good day</span></button>
+          <button class="photo-tile" data-full="assets/photos/memories-05.webp"><img src="assets/photos/memories-05.webp" alt="A photo booth memory"><span>one more for the album</span></button>
+          <button class="photo-tile" data-full="assets/photos/random-04.webp"><img src="assets/photos/random-04.webp" alt="A meal out"><span>another little moment</span></button>
+          <button class="photo-tile" data-full="assets/photos/binaa-04.webp"><img src="assets/photos/binaa-04.webp" alt="Binaa selfie"><span>a Bina moment</span></button>
+          <button class="photo-tile" data-full="assets/photos/binaa-05.webp"><img src="assets/photos/binaa-05.webp" alt="Binaa smiling"><span>one of your smiles</span></button>
+          <button class="photo-tile" data-full="assets/photos/binaa-06.webp"><img src="assets/photos/binaa-06.webp" alt="Binaa portrait"><span>just because</span></button>
+          <button class="photo-tile" data-full="assets/photos/pvj-01.webp"><img src="assets/photos/pvj-01.webp" alt="A moment at the photo booth"><span>photobooth memories</span></button>
+          <button class="photo-tile" data-full="assets/photos/pvj-04.webp"><img src="assets/photos/pvj-04.webp" alt="Browsing at PVJ"><span>looking around</span></button>
+          <button class="photo-tile" data-full="assets/photos/random-02.webp"><img src="assets/photos/random-02.webp" alt="A random little moment"><span>the in-between moments</span></button>
+        </div>
+      </section>
+
+      <section class="existential section-wrap" id="existential"><div class="existential-card"><div class="record-art"><div class="record"><span>RC<br>♡</span></div><small>REALITY CLUB<br>THE LITTLE SIDE A</small></div><div class="existential-copy"><p class="eyebrow">CHAPTER 03 · A SONG & A LITTLE THOUGHT</p><h2>Thank You for<br><em>Hijacking My<br>Existential Crisis</em></h2><p>Some people come into your life and somehow make the noise in your head a little quieter. Thank you for being one of those people.</p><a class="text-link" target="_blank" rel="noopener" href="https://open.spotify.com/search/Thank%20You%20for%20Hijacking%20My%20Existential%20Crisis%20Reality%20Club">Find the song · Reality Club ↗</a></div></div><div class="ticket-row"><span>ADMIT ONE</span><b>A LITTLE MOMENT WITH YOU</b><span>DEC 17 · FOREVER FILED</span></div></section>
+
+      <section class="reminders section-wrap" id="reminders"><div class="section-heading"><p class="eyebrow">CHAPTER 04 · KEEP THESE CLOSE</p><h2>Just a few<br><em>reminders.</em></h2><p class="muted">A few little notes. Open whichever one you need.</p></div>
+        <div class="letter-grid"><button class="open-note" data-note="capek"><span>♡</span><b>Open when you're tired</b><small>a little reminder for a long day</small></button><button class="open-note" data-note="ragu"><span>✳</span><b>Open when you doubt yourself</b><small>in case you forget</small></button><button class="open-note" data-note="senyum"><span>✿</span><b>Open when you need a smile</b><small>something small for you</small></button></div>
+      </section>
+
+      <section class="letter-section section-wrap" id="letter"><div class="letter-paper"><span class="tape"></span><p class="eyebrow">CHAPTER 05 · DECEMBER 17</p><p class="script">For you, Binaa.</p><h2>A letter<br><em>for you.</em></h2>
+        <div class="letter-body"><p>Haiii Binaaa!!!</p><p>Happy turning 24!!</p><p>Semoga di usia ini kamu bisa menjadi anak yang baik, semakin sholehah, dan semakin bahagia.</p><p>Semoga semua orang yang ada di sekitar kamu selalu merasakan kehangatan dan kebahagiaan dari kamu.</p><p>Semoga semua yang sedang kamu upayakan bisa segera tercapai. Semoga tahun depan bisa nonton konser MALIQ dan Reality Club.</p><p>Semoga dapet pekerjaan yang nyaman, aman, dan secure. Semoga rezekinya selalu dilancarkan dan semoga diberi kebahagiaan di setiap harinya.</p><p>Dan yang terpenting, semoga selalu menjadi Bina yang aku kenal yeayyy!!!</p><p class="letter-signoff">Happy birthday, Binaa!!!!</p></div><div class="letter-doodle">with lots of good wishes <span>♡</span></div>
+      </div></section>
+
+      <section class="finale section-wrap" id="finale"><div class="finale-card"><p class="eyebrow">ONE LAST LITTLE THING</p><h2>Make a<br><em>wish.</em></h2><p>It's your day, Binaa. Make a little wish.</p><div class="cake" aria-label="Birthday cake with candle"><div class="flame" id="flame">✦</div><div class="candle"></div><div class="icing"></div><div class="cake-top"></div><div class="cake-body"></div><div class="cake-plate"></div></div><button class="primary" id="wish-button">I made a wish <span>♡</span></button><p class="wish-message" id="wish-message" aria-live="polite"></p><p class="final-signoff">That's all for now.<br><span>Keep being you, Bina.</span></p></div></section>
+      <footer class="footer"><span>THE LITTLE THINGS ♡</span><span>made for Binaa · 17.12.2026</span><a href="#top">back to the beginning ↑</a></footer>
+    </div>
+  </main>
+
+  <dialog id="lightbox" class="lightbox"><button class="lightbox-close" aria-label="Close">×</button><img id="lightbox-image" alt="Expanded memory"><p>one for the little book ♡</p></dialog>
+  <dialog id="note-dialog" class="note-dialog"><button class="lightbox-close" aria-label="Close">×</button><p class="script">a little note for you</p><h3 id="note-title"></h3><p id="note-text"></p><span>♡</span></dialog>
+  <script src="app.js"></script>
+</body></html>
