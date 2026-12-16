@@ -1,0 +1,7 @@
+{
+  "name": "the-little-things-for-binaa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A little scrapbook birthday website for Binaa",
+  "dependencies": { "@netlify/blobs": "^8.1.0" }
+}
